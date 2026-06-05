@@ -1,0 +1,6 @@
+{
+  "name": "Parisian Cafe",
+  "description": "An immersive, romantic virtual experience featuring ambient sounds, coffee and pastry recipes, French cafe phrases with audio pronunciation, and a custom virtual postcard generator, set against a stunning sunset backdrop of Paris.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
